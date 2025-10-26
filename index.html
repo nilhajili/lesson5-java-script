@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body id="body" class="w-full h-screen flex flex-col justify-center items-center relative">
+
+    <h1 id="h1" class="hello text-3xl mb-5">Register form</h1>
+
+    <form class="flex flex-col gap-3" action="">
+        <input class="border border-zinc-300 p-3" placeholder="Enter your first name" id="firstnameInput" type="text">
+        <input class="border border-zinc-300 p-3" placeholder="Enter your last name" id="lastnameInput" type="text">
+        <input class="border border-zinc-300 p-3" placeholder="Enter your email" type="email" id="emailInput">
+        <div class="relative inline-block">
+            <input id="passwordInput" type="password" placeholder="Enter your password" class="border border-zinc-300 p-3 pr-10 rounded">
+            <img src="eye.svg" alt="Show password" id="showIcon" class="absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer" width="20" height="20" >
+            <img src="eye-crossed.svg" alt="Hide password" id="hideIcon" class="absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer hidden" width="20" height="20" >
+          </div>
+        <button id="registerBtn" class="bg-green-500 py-3">Register</button>
+    </form>
+
+    <button id="darkmodeToggle" class="absolute top-4 right-6 bg-red-400 px-3 py-2">Enable Darkmode</button>
+
+</body>
+
+</html>
